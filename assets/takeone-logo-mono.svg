@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 52" width="288" height="208" role="img" aria-label="TAKEONE 심볼 (단색)">
+  <!-- 단색판: 명함·문서·각인 등 인쇄용. currentColor 하나로만 그립니다. -->
+  <g fill="none" stroke="currentColor" stroke-width="1.9">
+    <rect x="4" y="17" width="64" height="26"/>
+  </g>
+  <g fill="currentColor">
+    <path d="M34 3.5 L21.8 14.1 L23.7 16.7 L34 6.9 Z"/>
+    <path d="M34 3.5 L40 5.7 L40 40.7 L34 40.7 Z"/>
+    <rect x="30.6" y="40.7" width="12.8" height="2.3"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 52" width="288" height="208" role="img" aria-labelledby="t1 tk">
+  <title id="t1">TAKEONE 심볼</title>
+  <desc id="tk">16:9 필름 프레임 위로 솟아오른 숫자 1 — 첫 테이크, 그리고 프레임을 넘어서는 이야기.</desc>
+  <!-- FRAME : 영화의 한 컷(16:9) -->
+  <rect x="4" y="17" width="64" height="26" fill="none" stroke="#F2EDE4" stroke-width="1.9"/>
+  <!-- 1 : 첫 테이크. 프레임 위로 솟아올라 프레임 밖으로 나간다 -->
+  <g fill="#C9974C">
+    <path d="M34 3.5 L21.8 14.1 L23.7 16.7 L34 6.9 Z"/>
+    <path d="M34 3.5 L40 5.7 L40 40.7 L34 40.7 Z"/>
+    <rect x="30.6" y="40.7" width="12.8" height="2.3"/>
+  </g>
+</svg>

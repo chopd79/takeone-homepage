@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140" role="img" aria-label="TAKEONE AI STUDIO">
+  <title>TAKEONE · AI STUDIO 로고 (가로 조합)</title>
+  <!-- 심볼 + 워드마크. 글자는 시스템 폰트로 그려지므로 인쇄·각인용으로는
+       `TAKEONE`을 아웃라인 처리한 버전을 쓰세요. (letter-spacing 0.16em / Pretendard SemiBold) -->
+  <g transform="translate(8,44) scale(1.0)">
+    <rect x="4" y="17" width="64" height="26" fill="none" stroke="#F2EDE4" stroke-width="1.9"/>
+    <g fill="#C9974C">
+      <path d="M34 3.5 L21.8 14.1 L23.7 16.7 L34 6.9 Z"/>
+      <path d="M34 3.5 L40 5.7 L40 40.7 L34 40.7 Z"/>
+      <rect x="30.6" y="40.7" width="12.8" height="2.3"/>
+    </g>
+  </g>
+  <line x1="104" y1="42" x2="104" y2="104" stroke="#F2EDE4" stroke-opacity=".22" stroke-width="1"/>
+  <g fill="#F2EDE4" font-family="Pretendard, Inter, 'Helvetica Neue', Arial, sans-serif">
+    <text x="128" y="76" font-size="40" font-weight="600" letter-spacing="6.4">TAKEONE</text>
+    <text x="130" y="99" font-size="11" font-weight="500" letter-spacing="5.2" fill="#C9974C">AI STUDIO</text>
+  </g>
+</svg>
