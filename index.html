@@ -292,9 +292,9 @@
     min-height:100%;
   }
   .panel::after{
-    content:attr(data-wm);position:absolute;right:-6px;bottom:-34px;
+    content:attr(data-wm);position:absolute;right:-14px;bottom:-52px;
     font-family:var(--serif);font-weight:400;font-size:clamp(120px,17vw,210px);line-height:1;
-    color:rgba(240,235,225,.028);pointer-events:none;letter-spacing:-.06em;
+    color:rgba(240,235,225,.019);pointer-events:none;letter-spacing:-.06em;
   }
   .panel[hidden]{display:none}
   .p-inner{position:relative;z-index:1;max-width:52ch}
@@ -420,13 +420,13 @@
   .optgroup{margin-bottom:18px}
   .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
   @media (max-width:520px){.opts{grid-template-columns:1fr}}
-  .opt{display:flex;align-items:center;gap:11px;border:1px solid var(--line);padding:10px 12px;cursor:pointer;transition:border-color .2s,background .2s}
-  .opt:hover{border-color:var(--line-2);background:rgba(255,255,255,.02)}
-  .opt input{appearance:none;-webkit-appearance:none;width:14px;height:14px;min-width:14px;padding:0;border:1px solid var(--line-2);border-radius:50%;margin:0;flex:0 0 auto;position:relative;transition:border-color .2s}
-  .opt input:checked{border-color:var(--gold)}
-  .opt input:checked::after{content:'';position:absolute;inset:2px;background:var(--gold);border-radius:50%}
-  .opt span{font-size:12.5px;color:var(--muted);line-height:1.5;transition:color .2s}
-  .opt input:checked + span{color:var(--ink)}
+  .opts .opt{display:flex;align-items:center;gap:10px;border:1px solid var(--line);padding:11px 12px;cursor:pointer;transition:border-color .2s,background .2s;margin:0}
+  .opts .opt:hover{border-color:var(--line-2);background:rgba(255,255,255,.02)}
+  .opts .opt input{appearance:none;-webkit-appearance:none;width:14px;height:14px;min-width:14px;padding:0;border:1px solid var(--line-2);border-radius:50%;margin:0;flex:0 0 auto;position:relative;transition:border-color .2s;background:transparent}
+  .opts .opt input:checked{border-color:var(--gold)}
+  .opts .opt input:checked::after{content:'';position:absolute;inset:2px;background:var(--gold);border-radius:50%}
+  .opts .opt span{font-family:var(--sans);font-size:12.5px;font-weight:300;letter-spacing:-.004em;text-transform:none;color:var(--muted);line-height:1.5;margin:0;transition:color .2s}
+  .opts .opt input:checked + span{color:var(--ink)}
   .form-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
   .form-note{font-size:11px;color:var(--dim);line-height:1.7;max-width:30ch}
   .submit{border:1px solid var(--gold);background:var(--gold);color:#0A0A0B;font-weight:500;padding:12px 20px;display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;transition:all .25s}
