@@ -1531,7 +1531,7 @@
     setSending(true);
 
     /* 릴레이 URL이 아직 설정되지 않은 사본이면 바로 메일 보내기로 안내합니다(무응답 방지). */
-    if (ENDPOINT.indexOf('https://script.google.com/macros/s/AKfycby6co1QbmaiRHcuW1ICZZ1AQD6mw_hfJB8qnRGDr9u9RaWsYP43lfksHCDZwjAx6wjQxg/exec') >= 0 || !/^https?:/.test(ENDPOINT)) {
+    if (!/^https?:\/\/[^\s]+$/.test(ENDPOINT)) {
       setSending(false);
       done(false, 'relay endpoint not configured');
       return;
